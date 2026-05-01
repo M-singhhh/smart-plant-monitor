@@ -1,0 +1,6 @@
+{
+  "name": "Smart Plant Monitor",
+  "description": "IoT-based plant health tracking with real-time weather from OpenMeteo, location picking via Leaflet map, AI-powered health analysis via Claude, and interactive growth charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
